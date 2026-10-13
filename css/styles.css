@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Rajdhani", sans-serif;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.a-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.a-logo svg {
+  width: 40px;
+  fill: #ff641c;
+}
+
+header nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  font-size: 2rem;
+}
+
+main {
+  padding: 20px;
+}
+
+main h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+main h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+main p {
+  margin-bottom: 10px;
+  font: 1rem;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.card {
+  border: 2px solid #ff641c;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.card img {
+  max-width: 80%;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  cursor: pointer;
+}
+
+.footer {
+  padding: 30px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer a {
+  text-decoration: none;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+/* ------------------------------------- */
+/*                COLORES                */
+/* ------------------------------------- */
+.bg-primary {
+  background-color: #1b663e;
+}
+
+.bg-secondary {
+  background-color: #ff641c;
+}
+
+.bg-dark {
+  background-color: #0c2d1c;
+}
+
+.text-light {
+  color: #ffffff;
+}
+
+.text-dark {
+  color: #17191d;
+}
+
+.text-secondary {
+  color: #ff641c;
+}
+
+/* ------------------------------------- */
+/*              CONTACTO                 */
+/* ------------------------------------- */
+
+.contacto {
+  text-align: center;
+}
+
+.contacto p {
+  font-size: 2rem;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+  padding: 10px;
+  border: 1px solid #ff641c;
+  border-radius: 5px;
+}
