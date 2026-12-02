@@ -1,3 +1,4 @@
+/* Base */
 * {
   margin: 0;
   padding: 0;
@@ -14,6 +15,7 @@ body {
   color: white;
 }
 
+/* Encabezado y navegación */
 header {
   display: flex;
   justify-content: space-between;
@@ -44,6 +46,12 @@ header nav ul li a {
   font-size: 2rem;
 }
 
+.contador-carrito {
+  color: #ff641c;
+  margin-left: 6px;
+}
+
+/* Contenido */
 main {
   padding: 20px;
 }
@@ -60,13 +68,13 @@ main h2 {
 
 main p {
   margin-bottom: 10px;
-  font: 1rem;
 }
 
 section {
   margin-bottom: 20px;
 }
 
+/* Tarjetas y botones */
 .card-container {
   display: flex;
   flex-wrap: wrap;
@@ -96,6 +104,46 @@ section {
   cursor: pointer;
 }
 
+/* Carrito */
+.acciones-carrito {
+  display: flex;
+  justify-content: center;
+}
+
+.carrito-pagina .btn-vaciar-carrito {
+  border: 2px solid #ff641c;
+  background: transparent;
+  color: #fff;
+  padding: 20px 40px;
+  font: inherit;
+  font-size: 1.8rem;
+}
+
+/* Contacto */
+.contacto {
+  text-align: center;
+}
+
+.contacto p {
+  font-size: 2rem;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+  padding: 10px;
+  border: 1px solid #ff641c;
+  border-radius: 5px;
+}
+
+/* Pie de página */
 .footer {
   padding: 30px;
 }
@@ -114,9 +162,7 @@ section {
   list-style: none;
 }
 
-/* ------------------------------------- */
-/*                COLORES                */
-/* ------------------------------------- */
+/* Colores reutilizables */
 .bg-primary {
   background-color: #1b663e;
 }
@@ -141,29 +187,28 @@ section {
   color: #ff641c;
 }
 
-/* ------------------------------------- */
-/*              CONTACTO                 */
-/* ------------------------------------- */
+@media (max-width: 480px) {
+  header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
 
-.contacto {
-  text-align: center;
-}
+  .header-nav ul {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
 
-.contacto p {
-  font-size: 2rem;
-}
+  .footer-container {
+    flex-wrap: wrap;
+  }
 
-.form-contacto {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  max-width: 500px;
-  margin: 20px auto;
-}
+  .card {
+    max-width: 100%;
+  }
 
-.form-contacto input,
-.form-contacto textarea {
-  padding: 10px;
-  border: 1px solid #ff641c;
-  border-radius: 5px;
+  .form-contacto input,
+  .form-contacto textarea {
+    min-width: 0;
+  }
 }

@@ -28,6 +28,11 @@
           <li>
             <a href="./pages/contacto.html" class="text-light">Contacto</a>
           </li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito" class="contador-carrito"></span
+            ></a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -43,69 +48,7 @@
       </section>
       <section>
         <h2>Nuestros productos</h2>
-        <div class="card-container">
-          <article class="card">
-            <img
-              src="./img/mancuernas-goma.jpg"
-              alt="imagen mancuernas de goma"
-            />
-            <h3>Mancuerna de Goma</h3>
-            <p></p>
-            <p>$4750.-</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card">
-            <img
-              src="./img/mancuernas-hexagonales-caucho.jpg"
-              alt="imagen mancuernas de caucho"
-            />
-            <h3>Mancuernas de Caucho 15Kg.</h3>
-            <p></p>
-            <p>$16190.-</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card">
-            <img
-              src="./img/equipo-completo-25kg.jpg"
-              alt="imagen kit barra con discos"
-            />
-            <h3>Equipo Completo 25Kg.</h3>
-            <p></p>
-            <p>$116900.-</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card">
-            <img
-              src="./img/colchoneta-camuflada-1mt.jpg"
-              alt="imagen colchoneta camuflada"
-            />
-            <h3>Colchoneta Camuflada 1Mts.</h3>
-            <p></p>
-            <p>$50700.-</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card">
-            <img src="./img/step-goma-azul.jpg" alt="imagen step azul" />
-            <h3>Step de Goma Azul</h3>
-            <p></p>
-            <p>$82800.-</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-        </div>
+        <div id="card-container" class="card-container"></div>
       </section>
     </main>
     <footer class="footer bg-dark text-light">
@@ -136,5 +79,6 @@
         <p>&copy; 2026 ARFIT. Todos los derechos reservados.</p>
       </div>
     </footer>
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>

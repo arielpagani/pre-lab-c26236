@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mancuerna de Goma",
+    "precio": 4750,
+    "imagen": "img/mancuernas-goma.jpg",
+    "alt": "imagen mancuernas de goma"
+  },
+  {
+    "id": 2,
+    "nombre": "Mancuernas de Caucho 15Kg.",
+    "precio": 16190,
+    "imagen": "img/mancuernas-hexagonales-caucho.jpg",
+    "alt": "imagen mancuernas de caucho"
+  },
+  {
+    "id": 3,
+    "nombre": "Equipo Completo 25Kg.",
+    "precio": 116900,
+    "imagen": "img/equipo-completo-25kg.jpg",
+    "alt": "imagen kit barra con discos"
+  },
+  {
+    "id": 4,
+    "nombre": "Colchoneta Camuflada 1Mts.",
+    "precio": 50700,
+    "imagen": "img/colchoneta-camuflada-1mt.jpg",
+    "alt": "imagen colchoneta camuflada"
+  },
+  {
+    "id": 5,
+    "nombre": "Step de Goma Azul",
+    "precio": 82800,
+    "imagen": "img/step-goma-azul.jpg",
+    "alt": "imagen step azul"
+  }
+]
